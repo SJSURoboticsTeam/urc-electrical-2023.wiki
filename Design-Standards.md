@@ -21,6 +21,92 @@ In the new version dialog, you type the version's name and description, and then
 
 _Credits to [EasyEDA Tutorial](https://docs.easyeda.com/en/Introduction/Version-Control/index.html#Version-Management)_
 
+### Common Keyboard Shortcuts
+**Both**
+
+**Shortcut**|**Function**
+:-----:|:-----:
+Space|Rotate selected objects
+Right-Click|Keep right-click to pan canvas; Open offset dialog when select one object
+A|Zoom In
+Z|Zoom Out
+D|Drag
+K|Fit Window
+R|Rotate selected objects
+X|Flip Horizontal(doesn’t support footprint)
+Y|Flip Vertical(doesn’t support footprint)
+CTRL+X|Cut
+CTRL+C|Copy
+CTRL+V|Paste
+CTRL+A|Select All
+CTRL+Z|Undo
+CTRL+Y|Redo
+CTRL+S|Save
+CTRL+F|Find Component
+CTRL+D|Design Manager
+
+**Schematic**
+
+**Shortcut**|**Function**
+:-----:|:-----:
+W|Draw Wire
+B|Draw Bus
+U|Bus Entry
+N|NetLabel
+P|Place Pin
+L|Draw Polyline
+O|Draw Polygon
+Q|Draw Bezier
+C|Draw Arc
+S|Draw Rect
+E|Draw Ellipse
+F|Freehand Draw
+T|Place Text
+I|Edit Selected Symbol
+CTRL+Q|NetFlag VCC
+CTRL+G|NetFlag GND
+F8|Run the Document Simulation
+CTRL+J|Open the Simulation Setting
+CTRL+SHIFT+X|Cross Probe and Place
+SHIFT+T|Open symbol wizard
+ALT+F|Open footprint manager
+
+**PCB**
+
+**Shortcut**|**Function**
+:-----:|:-----:
+W|Draw Track
+U|Draw Arc
+C|Draw Circle
+N|Draw Dimension
+S|Draw Text
+O|Draw Connect
+E|Draw copperArea
+T|Change To TopLayer; Change selected part to toplayer
+B|Change To BottomLayer; Change selected part to bottomlayer
+1|Change To Inner1
+2|Change To Inner2
+3|Change To Inner3
+4|Change To Inner4
+P|Place Pad
+Q|Change canvas unit
+V|Place Via
+M|Measure
+H|Highlight Net all the time, press it again cancel highlight
+L|Change Route Angle
+Open layer manager| 
+CTRL+Q|Hide/show network text
+SHIFT+M|Remove All Copper Area fill data
+SHIFT+B|Rebuild All Copper Area
+SHIFT+D|Move Object(s) by reference point
+SHIFT+G|Display track length while routing
+SHIFT+W|Show favorite track width while routing
+SHIFT+R|Change routing conflict
+SHIFT+S|Toggle layers which is not active
+SHIFT+Double Click|Delete selected track segment
+CTRL+SHIFT+V|Paste object(s) and keep the prefix, and hide the ratline layer
+CTRL+SHIFT+SPACE|Change routing angle, same as hotkey L
+CTRL+ALT+L|Enable all layers
 # Standoff and Mounting Holes
 * Standoff Distance: Standoff distance must be divisible by 0.1" / 2.54mm relative to each other
 * M3 Screw Spec
